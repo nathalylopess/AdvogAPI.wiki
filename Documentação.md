@@ -11,7 +11,8 @@ Selenium
 Setuptools
 
 **Descrição:** Implementação de XXXX.
-**Objetivo:** XXXXX.
+
+**Objetivo:** O objetivo deste projeto é permitir que o usuário solicite dados específicos das Unidades Judiciárias do GPSJus - TJRN e os receba em diferentes formatos (como .csv), de forma rápida e organizada. Dessa maneira, o usuário poderá acessar informações como processos em tramitação há mais de 100 dias, controle de prisões totais e controle de diligências (PJe), por exemplo, filtrados por grupos e localidade.
 
 ## 2. Descrição Detalhada do Projeto
 
