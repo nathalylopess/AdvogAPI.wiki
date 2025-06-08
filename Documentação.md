@@ -3,12 +3,12 @@
 ## 1. Visão geral
 
 **Tecnologias Utilizadas:**
-Python
-FastAPI
-Uvicorn
-Rich
-Selenium
-Setuptools
+* Python
+* FastAPI
+* Uvicorn
+* Rich
+* Selenium
+* Setuptools
 
 **Descrição:** Implementação de XXXX.
 
