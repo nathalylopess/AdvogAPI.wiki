@@ -2,7 +2,8 @@
 
 ## 1. Visão geral
 
-**Tecnologias Utilizadas:**
+### **Tecnologias Utilizadas:**
+
 * Python
 * FastAPI
 * Uvicorn
@@ -10,7 +11,17 @@
 * Selenium
 * Docker
 
-**Descrição:** Implementação de XXXX.
+### **Descrição:** 
+
+**Implementação da camada de API REST da AdvogAPI**
+
+O projeto é estruturado modularmente, com separação clara entre camadas e responsabilidades. A camada de API, implementada no arquivo `endpoints.py` dentro do pacote `app.api`, utiliza o FastAPI para definir os endpoints REST, que expõem os dados coletados das unidades judiciárias do TJRN.
+
+Os endpoints acessam os dados por meio da injeção de dependência do serviço `DataService` (em `app.services.data_service`), que gerencia a extração, armazenamento e atualização dos dados coletados via web scraping com Selenium (implementado em `app.services.scraper`). A aplicação transforma os dados brutos obtidos em estruturas tipadas, conforme os schemas definidos em `app.models.schemas`, garantindo a validação e a documentação automática pelo FastAPI.
+
+O sistema oferece funcionalidades para listar todas as unidades, consultar uma unidade específica e obter dados detalhados dos processos em tramitação, aplicando transformações que organizam as informações em formatos fáceis de consumir. Erros de processamento ou ausência de dados são tratados com exceções HTTP apropriadas, e o registro de logs é feito para facilitar a depuração.
+
+A aplicação é preparada para execução em ambiente Docker, visando facilitar a implantação.
 
 **Objetivo:** O objetivo deste projeto é permitir que o usuário solicite dados específicos das Unidades Judiciárias do GPSJus - TJRN e os receba em diferentes formatos (como .csv), de forma rápida e organizada. Dessa maneira, o usuário poderá acessar informações como processos em tramitação há mais de 100 dias, controle de prisões totais e controle de diligências (PJe), por exemplo, filtrados por grupos e localidade.
 
