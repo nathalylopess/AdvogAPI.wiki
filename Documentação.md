@@ -122,8 +122,14 @@ AdvogAPI/
 ```
 
 ### 3. Etapas de Entrega (Cronograma Detalhado)
-#### Etapa 1: 11 de mai. de 2025
-#### Etapa 2: 25 de mai. de 2025
+### 3. Etapas de Entrega (Cronograma Detalhado)
+
+#### Etapa 1: 11 de mai. de 2025  
+Nesta data foi produzido o **Documento de Requisitos** da aplicação *AdvogAPI*, contendo os requisitos funcionais e não funcionais, casos de uso, definições técnicas e metas do projeto. Saiba mais.
+
+#### Etapa 2: 25 de mai. de 2025  
+Foi realizada a primeira entrega de código no repositório do projeto, contendo a **estrutura inicial da API**, com configuração básica do ambiente, rotas iniciais e preparação para integração com os dados das Unidades Judiciárias.
+
 #### Etapa 3: 8 de jun. de 2025
 Escrita e organização do arquivo de documentação. Nele, foram detalhados os principais aspectos do projeto AdvogAPI, incluindo:
 
