@@ -60,8 +60,9 @@ AdvogAPI/
 ```
 
 ### 3. Etapas de Entrega (Cronograma Detalhado)
-#### Etapa 1:
-#### Etapa 2:
-#### Etapa 3:
-#### Etapa 4:
-#### Etapa 5:
+#### Etapa 1: 11 de mai. de 2025
+#### Etapa 2: 25 de mai. de 2025
+#### Etapa 3: 8 de jun. de 2025
+#### Etapa 4: 8 de jun. de 2025
+#### Etapa 5: 20 de jul. de 2025
+#### Etapa 6: 27 de jul. de 2025
