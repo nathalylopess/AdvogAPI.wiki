@@ -20,6 +20,10 @@ Setuptools
 XXXX
 
 ### 2.1 Funcionalidades Principais
+* **Funcionalidade 01:** XXXX
+* **Funcionalidade 02:** XXXX
+* **Funcionalidade 03:** XXXX
+* **Funcionalidade 04:** XXXX
 
 ### 2.2 Arquitetura do Código
 ```
