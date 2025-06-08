@@ -2,7 +2,7 @@
 
 ## 1. Visão geral
 
-### **Tecnologias Utilizadas:**
+### **Tecnologias Utilizadas**
 
 * Python
 * FastAPI
@@ -11,7 +11,7 @@
 * Selenium
 * Docker
 
-### **Descrição:** 
+### **Descrição** 
 
 **Implementação da camada de API REST da AdvogAPI**
 
@@ -23,7 +23,9 @@ O sistema oferece funcionalidades para listar todas as unidades, consultar uma u
 
 A aplicação é preparada para execução em ambiente Docker, visando facilitar a implantação.
 
-**Objetivo:** O objetivo deste projeto é permitir que o usuário solicite dados específicos das Unidades Judiciárias do GPSJus - TJRN e os receba em diferentes formatos (como .csv), de forma rápida e organizada. Dessa maneira, o usuário poderá acessar informações como processos em tramitação há mais de 100 dias, controle de prisões totais e controle de diligências (PJe), por exemplo, filtrados por grupos e localidade.
+### **Objetivo** 
+
+O objetivo deste projeto é permitir que o usuário solicite dados gerais ou específicos das Unidades Judiciárias do GPSJus - TJRN e os receba em diferentes formatos (como .csv), de forma rápida e organizada. Dessa maneira, o usuário poderá acessar informações como processos em tramitação há mais de 100 dias, controle de prisões totais e controle de diligências (PJe), por exemplo, filtrados por grupos e localidade.
 
 ## 2. Descrição Detalhada do Projeto
 
