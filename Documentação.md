@@ -142,6 +142,9 @@ Escrita e organização do arquivo de documentação. Nele, foram detalhados os 
 * Visão Geral, com destaque para as tecnologias utilizadas (Python, FastAPI, Uvicorn, Rich, Selenium, Setuptools);
 * Objetivo, explicitando a finalidade do projeto em fornecer ao usuário dados específicos das Unidades Judiciárias do GPSJus - TJRN de forma ágil e organizada, com suporte a formatos como .csv;
 * Descrição detalhada do projeto, apresentando a arquitetura do código, as funcionalidades previstas (como consultar processos em tramitação, controle de prisões, diligências, etc.), descrição das etapas, bem como a possibilidade de integrar inteligência artificial no futuro; 
+
+Em relação ao código, foram consertados alguns bugs e adicionada a conteinerização através do Docker.
+ 
 #### Etapa 4: 6 de jul. de 2025
 #### Etapa 5: 20 de jul. de 2025
 #### Etapa 6: 27 de jul. de 2025
