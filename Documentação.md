@@ -17,12 +17,15 @@
 ## 2. Descrição Detalhada do Projeto
 
 ### O que é o projeto?
-XXXX
+
+O projeto consiste em uma plataforma que permite aos usuários acessarem dados específicos das Unidades Judiciárias disponíveis no site GPSJus - TJRN, de forma rápida, organizada e em diferentes formatos, como arquivos .csv. Por meio do sistema, é possível consultar informações detalhadas, como processos em tramitação há mais de 100 dias, controle de prisões e diligências (PJe), filtrando por grupo (como o COJUD) e por localidade (por exemplo, todas as unidades de Caicó).
+
+Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário quando foi sua última consulta e se os dados estão atualizados ou em processo de atualização. O projeto também prevê a possibilidade de integrar inteligência artificial para apoiar o trabalho de advogados, com funcionalidades como análise de dados, interpretação de documentos digitais e geração automática de petições com base em comandos de texto. Outra funcionalidade planejada é a análise comparativa entre dados novos e dados anteriormente consultados.
 
 ### 2.1 Funcionalidades Principais
-* **Funcionalidade 01:** XXXX
-* **Funcionalidade 02:** XXXX
-* **Funcionalidade 03:** XXXX
+* **Funcionalidade 01:** GET('/api/v1/unidades')
+* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}
+* **Funcionalidade 03:** GET('/api/v1/unidades/{unit_id}/processos')
 * **Funcionalidade 04:** XXXX
 
 ### 2.2 Arquitetura do Código
