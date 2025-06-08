@@ -8,7 +8,7 @@
 * Uvicorn
 * Rich
 * Selenium
-* Setuptools
+* Docker
 
 **Descrição:** Implementação de XXXX.
 
@@ -115,10 +115,16 @@ AdvogAPI/
 │   │   ├── logger.py
 │   ├── __init__.py
 │   ├── main.py
+├── data/
+│   ├── dados_tjrn.json
+├── tests/
+│   ├── script_teste.py
 ├──  .gitignore
+├──  docker-compose.yml
+├──  Dockerfile
 ├──  README.md
 ├──  requirements.txt
-├──  script.py
+├──  setup.py
 ```
 
 ### 3. Etapas de Entrega (Cronograma Detalhado)
