@@ -24,9 +24,30 @@ Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário q
 
 ### 2.1 Funcionalidades Principais
 * **Funcionalidade 01:** GET('/api/v1/unidades')
-* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}
+* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}')
 * **Funcionalidade 03:** GET('/api/v1/unidades/{unit_id}/processos')
-* **Funcionalidade 04:** XXXX
+* **Funcionalidade 04:** GET('/api/v1/unidades/{unit_id}/procedimentos_e_peticoes_em_tramitacao')
+* **Funcionalidade 05:** GET('/api/v1/unidades/{unit_id}/suspensos_arquivo_provisorio')
+* **Funcionalidade 06:** GET('/api/v1/unidades/{unit_id}/processos_conclusos_por_tipo')
+* **Funcionalidade 07:** GET('/api/v1/unidades/{unit_id}/controle_de_prisoes')
+* **Funcionalidade 08:** GET('/api/v1/unidades/{unit_id}/controle_de_diligencias_pje')
+* **Funcionalidade 09:** GET('/api/v1/unidades/{unit_id}/demonstrativo_de_distribuicoes')
+* **Funcionalidade 10:** GET('/api/v1/unidades/{unit_id}/processos_baixados')
+* **Funcionalidade 11:** GET('/api/v1/unidades/{unit_id}/atos_judiciais_proferidos')
+* **Funcionalidade 12:** GET('/api/v1/unidades/{unit_id}/acervo')
+* **Funcionalidade 13:** GET('/api/v1/unidades/procedimentos_e_peticoes_em_tramitacao')
+* **Funcionalidade 14:** GET('/api/v1/unidades/suspensos_arquivo_provisorio')
+* **Funcionalidade 15:** GET('/api/v1/unidades/processos_conclusos_por_tipo')
+* **Funcionalidade 16:** GET('/api/v1/unidades/controle_de_prisoes')
+* **Funcionalidade 17:** GET('/api/v1/unidades/controle_de_diligencias_pje')
+* **Funcionalidade 18:** GET('/api/v1/unidades/demonstrativo_de_distribuicoes')
+* **Funcionalidade 19:** GET('/api/v1/unidades/processos_baixados')
+* **Funcionalidade 20:** GET('/api/v1/unidades/atos_judiciais_proferidos')
+* **Funcionalidade 21:** GET('/api/v1/unidades/acervo')
+
+
+
+
 
 ### 2.2 Arquitetura do Código
 ```
