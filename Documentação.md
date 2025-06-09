@@ -160,7 +160,7 @@ Em relação ao código, foram consertados alguns bugs e foi implementada a cont
  
 #### Etapa 4: 6 de jul. de 2025
 Para a entrega dessa etapa, visa-se: 
-* Implementar o SonarQube;
+* Usar SonarQube e Qodana para avaliação de código;
 * Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
 * Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
 * Elaborar um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
