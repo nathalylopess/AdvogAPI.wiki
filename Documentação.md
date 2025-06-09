@@ -158,6 +158,7 @@ Em relação ao código, foram consertados alguns bugs e foi implementada a cont
 Entrega prevista com foco em:
 * Testes e depuração de erros, bugs e comportamentos indesejados;
 * Avaliação de qualidade de código com SonarQube e Qodana;
+* Garantia de legibilidade, com comentários claros, organização dos blocos de código e nomenclaturas padronizadas, facilitando futuras manutenções;
 * Modularização os seguintes arquivos:
   * `app/api/endpoints.py`
   * `app/models/schemas.py`
@@ -177,6 +178,7 @@ Entrega com foco na integração entre backend e frontend:
 * Botão para execução manual do `scraper`, assim como retorno visual para o usuário caso o `scraper` já esteja em execução;
 * Construção de um sistema de autenticação, para garantir que apenas aplicações/usuários permitidos possam consumir a API;
 * Implementação IA para análise de dados e geração de relatórios, comparando os dados atuais com registros anteriores para identificar variações ou tendências;
+* Garantia de legibilidade, com comentários claros, organização dos blocos de código e nomenclaturas padronizadas, facilitando futuras manutenções;
 * Captura dos dados que serão fornecidos nos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21;
 * Atualização nos schemas para refletir os novos dados;
 * Entrega dos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
