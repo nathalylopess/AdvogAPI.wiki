@@ -159,5 +159,10 @@ Escrita e organização do arquivo de documentação. Nele, foram detalhados os 
 Em relação ao código, foram consertados alguns bugs e foi implementada a conteinerização através do Docker.
  
 #### Etapa 4: 6 de jul. de 2025
+Para a entrega dessa etapa, visa-se: 
+* Implementar o SonarQube;
+* Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
+* Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
+
 #### Etapa 5: 20 de jul. de 2025
 #### Etapa 6: 27 de jul. de 2025
