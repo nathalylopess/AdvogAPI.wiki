@@ -169,4 +169,9 @@ Para a entrega dessa etapa, visa-se:
 * Entregar os endpoints 04, 05, 06, 07, 08, 09 e 10.
 
 #### Etapa 5: 20 de jul. de 2025
+Para a entrega dessa etapa, visa-se:
+* Implementação das páginas prototipadas no Figma, fornecendo um frontend com interface agradável e intuitiva;
+* Construção de um sistema de autenticação, para garantir que apenas aplicações/usuários permitidos possam consumir a API; 
+
+
 #### Etapa 6: 27 de jul. de 2025
