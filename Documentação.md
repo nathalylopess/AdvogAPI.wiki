@@ -152,11 +152,11 @@ Foi realizada a primeira entrega de código no repositório do projeto, contendo
 #### Etapa 3: 8 de jun. de 2025 ✅
 Escrita e organização do arquivo de documentação. Nele, foram detalhados os principais aspectos do projeto AdvogAPI, incluindo:
 
-* Visão Geral, com destaque para as tecnologias utilizadas (Python, FastAPI, Uvicorn, Rich, Selenium, Setuptools);
+* Visão Geral, com destaque para as tecnologias utilizadas (Python, FastAPI, Uvicorn, Rich, Selenium, Chrome Driver, Docker);
 * Objetivo, explicitando a finalidade do projeto em fornecer ao usuário dados específicos das Unidades Judiciárias do GPSJus - TJRN de forma ágil e organizada, com suporte a formatos como .csv;
 * Descrição detalhada do projeto, apresentando a arquitetura do código, as funcionalidades previstas (como consultar processos em tramitação, controle de prisões, diligências, etc.), descrição das etapas, bem como a possibilidade de integrar inteligência artificial no futuro; 
 
-Em relação ao código, foram consertados alguns bugs e está sendo implementada (em progresso, no momento) a conteinerização através do Docker.
+Em relação ao código, foram consertados alguns bugs e foi implementada a conteinerização através do Docker.
  
 #### Etapa 4: 6 de jul. de 2025
 #### Etapa 5: 20 de jul. de 2025
