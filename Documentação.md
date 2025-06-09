@@ -155,18 +155,21 @@ Escrita e organização do arquivo de documentação. Nele, foram detalhados os 
 Em relação ao código, foram consertados alguns bugs e foi implementada a conteinerização através do Docker.
  
 #### Etapa 4: 6 de jul. de 2025
-Para a entrega dessa etapa, visa-se: 
-* Testar e depurar, em busca de erros, bugs e comportamentos indesejados;
-* Usar SonarQube e Qodana para avaliação de código;
-* Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
-* Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
-* Elaborar um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
-* Capturar os dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12;
-* Acrescentar nos schemas os tipos de dados adquiridos no ponto anterior;
-* Entregar os endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12.
+Entrega prevista com foco em:
+* Testes e depuração de erros, bugs e comportamentos indesejados;
+* Avaliação de qualidade de código com SonarQube e Qodana;
+* Modularização os seguintes arquivos:
+  * app/api/endpoints.py
+  * app/models/schemas.py
+  * app/services/scraper.py
+* Atualização no scraper.py para salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
+* Elaboração de um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
+* Captura dos dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12;
+* Atualização nos schemas para refletir os novos dados;
+* Entrega dos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12.
 
 #### Etapa 5: 20 de jul. de 2025
-Para a entrega dessa etapa, visa-se:
+Entrega prevista com foco em:
 * Testar e depurar, em busca de erros, bugs e comportamentos indesejados;
 * Implementação das páginas prototipadas no Figma, fornecendo um frontend com interface agradável e intuitiva;
 * Através das páginas, permitir que o usuário solicite dados das Unidades Judiciárias, com opções de filtro e formato de saída (.csv, .xlsx, etc);
