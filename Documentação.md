@@ -164,6 +164,9 @@ Para a entrega dessa etapa, visa-se:
 * Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
 * Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
 * Elaborar um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
+* Capturar os dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09 e 10;
+* Acrescentar nos schemas os tipos de dados adquiridos no ponto anterior;
+* Entregar os endpoints 04, 05, 06, 07, 08, 09 e 10.
 
 #### Etapa 5: 20 de jul. de 2025
 #### Etapa 6: 27 de jul. de 2025
