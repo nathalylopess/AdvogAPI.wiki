@@ -186,5 +186,5 @@ Nesta etapa, o foco será consolidar e preparar a versão final da aplicação, 
 * Revisão completa do código, identificando e corrigindo possíveis falhas, inconsistências ou comportamentos indesejados;
 * Garantia de legibilidade, com comentários claros, organização dos blocos de código e nomenclaturas padronizadas, facilitando futuras manutenções;
 * Limpeza de código, removendo trechos obsoletos, redundantes ou não utilizados;
-* Verificação da estrutura de pastas, arquivos e dependências, garantindo um projeto coeso e otimizado;
+* Verificação da estrutura de pastas, arquivos e dependências, para garantir um projeto coeso e otimizado;
 * Preparação para entrega final, refinamento e apresentação do sistema.
