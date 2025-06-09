@@ -156,6 +156,7 @@ Em relação ao código, foram consertados alguns bugs e foi implementada a cont
  
 #### Etapa 4: 6 de jul. de 2025
 Para a entrega dessa etapa, visa-se: 
+* Testar e depurar, em busca de erros, bugs e comportamentos indesejados;
 * Usar SonarQube e Qodana para avaliação de código;
 * Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
 * Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
@@ -166,6 +167,7 @@ Para a entrega dessa etapa, visa-se:
 
 #### Etapa 5: 20 de jul. de 2025
 Para a entrega dessa etapa, visa-se:
+* Testar e depurar, em busca de erros, bugs e comportamentos indesejados;
 * Implementação das páginas prototipadas no Figma, fornecendo um frontend com interface agradável e intuitiva;
 * Através das páginas, permitir que o usuário solicite dados das Unidades Judiciárias, com opções de filtro e formato de saída (.csv, .xlsx, etc);
 * Histórico para transitar entre diferentes datas de dados coletados, bem como exibição de quando foi a última consulta;
@@ -177,3 +179,5 @@ Para a entrega dessa etapa, visa-se:
 * Entregar os endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
 
 #### Etapa 6: 27 de jul. de 2025
+Para a entrega dessa etapa, visa-se:
+
