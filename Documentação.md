@@ -171,6 +171,9 @@ Para a entrega dessa etapa, visa-se:
 #### Etapa 5: 20 de jul. de 2025
 Para a entrega dessa etapa, visa-se:
 * Implementação das páginas prototipadas no Figma, fornecendo um frontend com interface agradável e intuitiva;
+* Através das páginas, permitir que o usuário solicite dados das Unidades Judiciárias, com opções de filtro e formato de saída (.csv, .xlsx, etc).
+* Histórico para transitar entre diferentes datas de dados coletados, bem como exibição de quando foi a última consulta
+* Botão para execução manual do scraper, assim como retorno visual para o usuário caso o scraper já esteja em execução.
 * Construção de um sistema de autenticação, para garantir que apenas aplicações/usuários permitidos possam consumir a API; 
 
 
