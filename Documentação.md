@@ -182,4 +182,10 @@ Entrega com foco na integração entre backend e frontend:
 * Entrega dos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
 
 #### Etapa 6: 27 de jul. de 2025
-Para a entrega final, visa-se realizar uma revisão final do código e solucionar possíveis problemas. Deve-se certificar que o código está devidamente comentado e legível, adequado para manutenções futuras. Além disso, deverá ser feita uma limpeza de códigos desnecessários e repetidos.
+Entrega Final – Revisão e refinamento do Projeto
+Nesta etapa, o foco será consolidar e preparar a versão final da aplicação, com as seguintes ações:
+* Revisão completa do código, identificando e corrigindo possíveis falhas, inconsistências ou comportamentos indesejados;
+* Garantia de legibilidade, com comentários claros, organização dos blocos de código e nomenclaturas padronizadas, facilitando futuras manutenções;
+* Limpeza de código, removendo trechos obsoletos, redundantes ou não utilizados;
+* Verificação da estrutura de pastas, arquivos e dependências, garantindo um projeto coeso e otimizado;
+* Preparação para entrega final e apresentação do sistema.
