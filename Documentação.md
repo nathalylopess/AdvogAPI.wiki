@@ -163,6 +163,7 @@ Para a entrega dessa etapa, visa-se:
 * Implementar o SonarQube;
 * Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
 * Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
+* Elaborar um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
 
 #### Etapa 5: 20 de jul. de 2025
 #### Etapa 6: 27 de jul. de 2025
