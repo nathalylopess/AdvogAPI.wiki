@@ -100,10 +100,6 @@ Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário q
 * **Funcionalidade 21:** GET('/api/v1/unidades/acervo')  
   Exibe o acervo total de processos ativos em todas as unidades.
 
-
-
-
-
 ### 2.2 Arquitetura do Código
 ```
 AdvogAPI/
@@ -164,9 +160,9 @@ Para a entrega dessa etapa, visa-se:
 * Modularizar os seguintes códigos: app/api/endpoints.py, app/models/schemas.py e app/services/scraper.py;
 * Fazer o scraper.py salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
 * Elaborar um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
-* Capturar os dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09 e 10;
+* Capturar os dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12;
 * Acrescentar nos schemas os tipos de dados adquiridos no ponto anterior;
-* Entregar os endpoints 04, 05, 06, 07, 08, 09 e 10.
+* Entregar os endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12.
 
 #### Etapa 5: 20 de jul. de 2025
 Para a entrega dessa etapa, visa-se:
@@ -176,5 +172,8 @@ Para a entrega dessa etapa, visa-se:
 * Botão para execução manual do scraper, assim como retorno visual para o usuário caso o scraper já esteja em execução;
 * Construção de um sistema de autenticação, para garantir que apenas aplicações/usuários permitidos possam consumir a API;
 * Implementar IA para analisar os dados e gerar relatórios, comparando os dados atuais com registros anteriores para identificar variações ou tendências.
+* Capturar os dados que serão fornecidos nos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21;
+* Acrescentar nos schemas os tipos de dados adquiridos no ponto anterior;
+* Entregar os endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
 
 #### Etapa 6: 27 de jul. de 2025
