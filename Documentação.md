@@ -26,7 +26,7 @@ A aplicação é preparada para execução em ambiente Docker, visando facilitar
 
 ### **Objetivo** 
 
-O objetivo deste projeto é permitir que o usuário solicite dados gerais ou específicos das Unidades Judiciárias do GPSJus - TJRN e os receba em diferentes formatos (como .csv), de forma rápida e organizada. Dessa maneira, o usuário poderá acessar informações como processos em tramitação há mais de 100 dias, controle de prisões totais e controle de diligências (PJe), por exemplo, filtrados por grupos e localidade.
+O objetivo deste projeto é permitir que o usuário solicite dados gerais ou específicos das Unidades Judiciárias do  [GPSJus - TJRN](https://gpsjus.tjrn.jus.br/1grau_gerencial_publico.php) e os receba em diferentes formatos (como .csv), de forma rápida e organizada. Dessa maneira, o usuário poderá acessar informações como processos em tramitação há mais de 100 dias, controle de prisões totais e controle de diligências (PJe), por exemplo, filtrados por grupos e localidade.
 
 ## 2. Descrição Detalhada do Projeto
 
