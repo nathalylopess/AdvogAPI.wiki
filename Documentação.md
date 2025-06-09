@@ -159,10 +159,10 @@ Entrega prevista com foco em:
 * Testes e depuração de erros, bugs e comportamentos indesejados;
 * Avaliação de qualidade de código com SonarQube e Qodana;
 * Modularização os seguintes arquivos:
-  * app/api/endpoints.py
-  * app/models/schemas.py
-  * app/services/scraper.py
-* Atualização no scraper.py para salvar a data e a hora que os dados foram coletados no dados_tjrn.json. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
+  * `app/api/endpoints.py`
+  * `app/models/schemas.py`
+  * `app/services/scraper.py`
+* Atualização no `scraper` para salvar a data e a hora que os dados foram coletados no `dados_tjrn.json`. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
 * Elaboração de um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
 * Captura dos dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12;
 * Atualização nos schemas para refletir os novos dados;
@@ -172,9 +172,9 @@ Entrega prevista com foco em:
 Entrega com foco na integração entre backend e frontend:
 * Testes e correções adicionais;
 * Implementação das páginas prototipadas no Figma, fornecendo um frontend com interface agradável e intuitiva;
-* Funcionalidade para o usuário solicitar dados das Unidades Judiciárias, com opções de filtro e formato de saída (.csv, .xlsx, etc);
+* Funcionalidade para o usuário solicitar dados das Unidades Judiciárias, com opções de filtro e formato de saída (`.csv`, `.xlsx`, etc);
 * Histórico para transitar entre diferentes datas de dados coletados, bem como exibição de quando foi a última consulta;
-* Botão para execução manual do scraper, assim como retorno visual para o usuário caso o scraper já esteja em execução;
+* Botão para execução manual do `scraper`, assim como retorno visual para o usuário caso o `scraper` já esteja em execução;
 * Construção de um sistema de autenticação, para garantir que apenas aplicações/usuários permitidos possam consumir a API;
 * Implementação IA para análise de dados e geração de relatórios, comparando os dados atuais com registros anteriores para identificar variações ou tendências;
 * Captura dos dados que serão fornecidos nos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21;
