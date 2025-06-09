@@ -182,4 +182,4 @@ Entrega com foco na integração entre backend e frontend:
 * Entrega dos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
 
 #### Etapa 6: 27 de jul. de 2025
-Para a entrega final, visa-se realizar uma revisão final do código e solucionar possíveis problemas.
+Para a entrega final, visa-se realizar uma revisão final do código e solucionar possíveis problemas. Deve-se certificar que o código está devidamente comentado e legível, adequado para manutenções futuras. Além disso, deverá ser feita uma limpeza de códigos desnecessários e repetidos.
