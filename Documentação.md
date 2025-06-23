@@ -143,7 +143,7 @@ AdvogAPI/
 Nesta data foi produzido o **Documento de Requisitos** da aplicação *AdvogAPI*, contendo os requisitos funcionais e não funcionais, casos de uso, definições técnicas e metas do projeto. [Saiba mais](https://github.com/nathalylopess/AdvogAPI/wiki/Documento-de-Requisitos).
 
 #### Etapa 2: 25 de mai. de 2025 ✅
-Foi realizada a primeira entrega de código no repositório do projeto, contendo a **estrutura inicial da API**, com configuração básica do ambiente, rotas iniciais e preparação para integração com os dados das Unidades Judiciárias. Para acompanhar o progresso, [clique aqui](https://github.com/nathalylopess/AdvogAPI). 
+Foi realizada a primeira entrega de código no repositório do projeto, contendo a **estrutura inicial da API**, com configuração básica do ambiente, rotas iniciais (01, 02 e 03) e preparação para integração com os dados das Unidades Judiciárias. Para acompanhar o progresso, [clique aqui](https://github.com/nathalylopess/AdvogAPI). 
 
 #### Etapa 3: 8 de jun. de 2025 ✅
 Escrita e organização do arquivo de documentação. Nele, foram detalhados os principais aspectos do projeto AdvogAPI, incluindo:
