@@ -115,6 +115,7 @@ AdvogAPI/
 ├── app/
 │   ├── api/
 │   │   ├── __init__.py
+│   │   ├── authentication.py
 │   │   ├── endpoints.py
 │   ├── core/
 │   │   ├── __init__.py
@@ -128,7 +129,10 @@ AdvogAPI/
 │   ├── services/
 │   │   ├── __init__.py
 │   │   ├── data_service.py
-│   │   ├── scraper.py
+│   │   ├── driver_setup.py
+│   │   ├── scraping_logic.py
+│   │   ├── tjrn_scraper.py
+│   │   ├── utils.py
 │   ├── utils/
 │   │   ├── __init__.py
 │   │   ├── logger.py
@@ -137,13 +141,16 @@ AdvogAPI/
 ├── data/
 │   ├── dados_tjrn.json
 ├── tests/
+│   ├── __init__.py
 │   ├── script_teste.py
+│   ├── test_example.py
 ├──  .gitignore
 ├──  docker-compose.yml
 ├──  Dockerfile
 ├──  README.md
 ├──  requirements.txt
-├──  setup.py
+├──  sonar-project.properties
+├──  wait-for-it.sh
 ```
 
 ### 3. Etapas de Entrega (Cronograma Detalhado)
