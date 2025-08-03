@@ -43,7 +43,7 @@ Estas rotas retornam dados coletados de todas as unidades:
 * **Funcionalidade 01:** GET('/api/v1/unidades')  
   Retorna a lista de todas as unidades judiciárias disponíveis no sistema.
 
-* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}/processos')  
+* **Funcionalidade 02:** GET('/api/v1/unidades/processos')  
   Retorna a lista de processos vinculados às unidades judiciárias.
 
 * **Funcionalidade 03:** GET('/api/v1/unidades/procedimentos_e_peticoes_em_tramitacao')  
