@@ -143,7 +143,6 @@ AdvogAPI/
 ├── tests/
 │   ├── __init__.py
 │   ├── script_teste.py
-│   ├── test_example.py
 ├──  .gitignore
 ├──  docker-compose.yml
 ├──  Dockerfile
