@@ -174,9 +174,9 @@ Entrega prevista com foco em:
   * `app/services/scraper.py`
 * Atualização no `scraper` para salvar a data e a hora que os dados foram coletados no `dados_tjrn.json`. Isso servirá para que o usuário possa acessar a situação daqueles dados em diferentes momentos;
 * Elaboração de um protótipo no Figma de páginas para o sistema, de maneira que permita uma interação de alto nível para o usuário e possa ser utilizado como referência para implementar o Frontend posteriormente;
-* Captura dos dados que serão fornecidos nos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12;
+* Captura dos dados que serão fornecidos nos endpoints da categoria `unidade específica`;
 * Atualização nos schemas para refletir os novos dados;
-* Entrega dos endpoints 04, 05, 06, 07, 08, 09, 10, 11 e 12.
+* Entrega dos endpoints da categoria `unidade específica`.
 
 #### Etapa 5: 20 de jul. de 2025
 Entrega com foco na integração entre backend e frontend:
@@ -188,9 +188,9 @@ Entrega com foco na integração entre backend e frontend:
 * Construção de um sistema de autenticação, para garantir que apenas aplicações/usuários permitidos possam consumir a API;
 * Implementação IA para análise de dados e geração de relatórios, comparando os dados atuais com registros anteriores para identificar variações ou tendências;
 * Garantia de legibilidade, com comentários claros, organização dos blocos de código e nomenclaturas padronizadas, facilitando futuras manutenções;
-* Captura dos dados que serão fornecidos nos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21;
+* Captura dos dados que serão fornecidos nos endpoints da categoria unidades;
 * Atualização nos schemas para refletir os novos dados;
-* Entrega dos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
+* Entrega dos endpoints  da categoria unidades.
 
 #### Etapa 6: 03 de ago. de 2025
 Nesta etapa, o foco será consolidar e preparar a versão final da aplicação, com as seguintes ações:
