@@ -43,70 +43,71 @@ Estas rotas retornam dados coletados de todas as unidades:
 * **Funcionalidade 01:** GET('/api/v1/unidades')  
   Retorna a lista de todas as unidades judiciárias disponíveis no sistema.
 
-* **Funcionalidade 13:** GET('/api/v1/unidades/procedimentos_e_peticoes_em_tramitacao')  
+* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}/processos')  
+  Retorna a lista de processos vinculados às unidades judiciárias.
+
+* **Funcionalidade 03:** GET('/api/v1/unidades/procedimentos_e_peticoes_em_tramitacao')  
   Retorna dados agregados sobre petições e procedimentos em tramitação em todas as unidades.
 
-* **Funcionalidade 14:** GET('/api/v1/unidades/suspensos_arquivo_provisorio')  
+* **Funcionalidade 04:** GET('/api/v1/unidades/suspensos_arquivo_provisorio')  
   Exibe o total de processos suspensos ou arquivados provisoriamente em todas as unidades.
 
-* **Funcionalidade 15:** GET('/api/v1/unidades/processos_conclusos_por_tipo')  
+* **Funcionalidade 05:** GET('/api/v1/unidades/processos_conclusos_por_tipo')  
   Informa o total de processos conclusos por tipo em todas as unidades judiciárias.
 
-* **Funcionalidade 16:** GET('/api/v1/unidades/controle_de_prisoes')  
+* **Funcionalidade 06:** GET('/api/v1/unidades/controle_de_prisoes')  
   Exibe o controle geral de prisões em todas as unidades do sistema.
 
-* **Funcionalidade 17:** GET('/api/v1/unidades/controle_de_diligencias_pje')  
+* **Funcionalidade 07:** GET('/api/v1/unidades/controle_de_diligencias_pje')  
   Fornece o controle consolidado das diligências do PJe em todas as unidades.
 
-* **Funcionalidade 18:** GET('/api/v1/unidades/demonstrativo_de_distribuicoes')  
+* **Funcionalidade 08:** GET('/api/v1/unidades/demonstrativo_de_distribuicoes')  
   Retorna um demonstrativo geral de distribuições de processos em todas as unidades.
 
-* **Funcionalidade 19:** GET('/api/v1/unidades/processos_baixados')  
+* **Funcionalidade 09:** GET('/api/v1/unidades/processos_baixados')  
   Lista o total de processos baixados por todas as unidades judiciárias.
 
-* **Funcionalidade 20:** GET('/api/v1/unidades/atos_judiciais_proferidos')  
+* **Funcionalidade 10:** GET('/api/v1/unidades/atos_judiciais_proferidos')  
   Mostra a quantidade de atos judiciais proferidos por todas as unidades.
 
-* **Funcionalidade 21:** GET('/api/v1/unidades/acervo')  
+* **Funcionalidade 11:** GET('/api/v1/unidades/acervo')  
   Exibe o acervo total de processos ativos em todas as unidades.
 
 ### Unidade específica
 Estas rotas retornam dados de uma unidade judiciária específica, utilizando `{unit_id}` como parâmetro:
 
-* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}')  
+* **Funcionalidade 01:** GET('/api/v1/unidades/{unit_id}')  
   Retorna informações detalhadas sobre uma unidade judiciária específica.
 
-* **Funcionalidade 03:** GET('/api/v1/unidades/{unit_id}/processos')  
+* **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}/processos')  
   Retorna a lista de processos vinculados à unidade judiciária informada.
 
-* **Funcionalidade 04:** GET('/api/v1/unidades/{unit_id}/procedimentos_e_peticoes_em_tramitacao')  
+* **Funcionalidade 03:** GET('/api/v1/unidades/{unit_id}/procedimentos_e_peticoes_em_tramitacao')  
   Lista os procedimentos e petições que estão atualmente em tramitação na unidade especificada.
 
-* **Funcionalidade 05:** GET('/api/v1/unidades/{unit_id}/suspensos_arquivo_provisorio')  
+* **Funcionalidade 04:** GET('/api/v1/unidades/{unit_id}/suspensos_arquivo_provisorio')  
   Informa os processos suspensos e/ou arquivados provisoriamente na unidade.
 
-* **Funcionalidade 06:** GET('/api/v1/unidades/{unit_id}/processos_conclusos_por_tipo')  
+* **Funcionalidade 05:** GET('/api/v1/unidades/{unit_id}/processos_conclusos_por_tipo')  
   Retorna a quantidade de processos conclusos, classificados por tipo, da unidade indicada.
 
-* **Funcionalidade 07:** GET('/api/v1/unidades/{unit_id}/controle_de_prisoes')  
+* **Funcionalidade 06:** GET('/api/v1/unidades/{unit_id}/controle_de_prisoes')  
   Exibe o controle das prisões efetuadas e registradas pela unidade judiciária.
 
-* **Funcionalidade 08:** GET('/api/v1/unidades/{unit_id}/controle_de_diligencias_pje')  
+* **Funcionalidade 07:** GET('/api/v1/unidades/{unit_id}/controle_de_diligencias_pje')  
   Lista o controle de diligências no sistema PJe da unidade selecionada.
 
-* **Funcionalidade 09:** GET('/api/v1/unidades/{unit_id}/demonstrativo_de_distribuicoes')  
+* **Funcionalidade 08:** GET('/api/v1/unidades/{unit_id}/demonstrativo_de_distribuicoes')  
   Fornece um demonstrativo com os dados de distribuição processual da unidade.
 
-* **Funcionalidade 10:** GET('/api/v1/unidades/{unit_id}/processos_baixados')  
+* **Funcionalidade 09:** GET('/api/v1/unidades/{unit_id}/processos_baixados')  
   Retorna a quantidade de processos baixados (finalizados) na unidade indicada.
 
-* **Funcionalidade 11:** GET('/api/v1/unidades/{unit_id}/atos_judiciais_proferidos')  
+* **Funcionalidade 10:** GET('/api/v1/unidades/{unit_id}/atos_judiciais_proferidos')  
   Lista os atos judiciais (decisões, despachos, sentenças) proferidos pela unidade.
 
-* **Funcionalidade 12:** GET('/api/v1/unidades/{unit_id}/acervo')  
+* **Funcionalidade 11:** GET('/api/v1/unidades/{unit_id}/acervo')  
   Apresenta o acervo total de processos ativos na unidade judiciária.
-
-
 
 ### 2.2 Arquitetura do Código
 ```
