@@ -73,7 +73,7 @@ Estas rotas retornam dados coletados de todas as unidades:
 * **Funcionalidade 11:** GET('/api/v1/unidades/acervo')  
   Exibe o acervo total de processos ativos em todas as unidades.
 
-### Unidade específica
+#### Unidade específica
 Estas rotas retornam dados de uma unidade judiciária específica, utilizando `{unit_id}` como parâmetro:
 
 * **Funcionalidade 01:** GET('/api/v1/unidades/{unit_id}')  
