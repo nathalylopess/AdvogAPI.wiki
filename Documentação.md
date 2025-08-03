@@ -37,8 +37,41 @@ O projeto consiste em uma plataforma que permite aos usuários acessarem dados e
 Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário quando foi sua última consulta e se os dados estão atualizados ou em processo de atualização. O projeto também prevê a possibilidade de integrar inteligência artificial para apoiar o trabalho de advogados, com funcionalidades como análise de dados, interpretação de documentos digitais e geração automática de petições com base em comandos de texto. Outra funcionalidade planejada é a análise comparativa entre dados novos e dados anteriormente consultados.
 
 ### 2.1 Funcionalidades Principais
+#### Unidades
+Estas rotas retornam dados coletados de todas as unidades:
+
 * **Funcionalidade 01:** GET('/api/v1/unidades')  
   Retorna a lista de todas as unidades judiciárias disponíveis no sistema.
+
+* **Funcionalidade 13:** GET('/api/v1/unidades/procedimentos_e_peticoes_em_tramitacao')  
+  Retorna dados agregados sobre petições e procedimentos em tramitação em todas as unidades.
+
+* **Funcionalidade 14:** GET('/api/v1/unidades/suspensos_arquivo_provisorio')  
+  Exibe o total de processos suspensos ou arquivados provisoriamente em todas as unidades.
+
+* **Funcionalidade 15:** GET('/api/v1/unidades/processos_conclusos_por_tipo')  
+  Informa o total de processos conclusos por tipo em todas as unidades judiciárias.
+
+* **Funcionalidade 16:** GET('/api/v1/unidades/controle_de_prisoes')  
+  Exibe o controle geral de prisões em todas as unidades do sistema.
+
+* **Funcionalidade 17:** GET('/api/v1/unidades/controle_de_diligencias_pje')  
+  Fornece o controle consolidado das diligências do PJe em todas as unidades.
+
+* **Funcionalidade 18:** GET('/api/v1/unidades/demonstrativo_de_distribuicoes')  
+  Retorna um demonstrativo geral de distribuições de processos em todas as unidades.
+
+* **Funcionalidade 19:** GET('/api/v1/unidades/processos_baixados')  
+  Lista o total de processos baixados por todas as unidades judiciárias.
+
+* **Funcionalidade 20:** GET('/api/v1/unidades/atos_judiciais_proferidos')  
+  Mostra a quantidade de atos judiciais proferidos por todas as unidades.
+
+* **Funcionalidade 21:** GET('/api/v1/unidades/acervo')  
+  Exibe o acervo total de processos ativos em todas as unidades.
+
+### Unidade específica
+Estas rotas retornam dados de uma unidade judiciária específica, utilizando `{unit_id}` como parâmetro:
 
 * **Funcionalidade 02:** GET('/api/v1/unidades/{unit_id}')  
   Retorna informações detalhadas sobre uma unidade judiciária específica.
@@ -73,32 +106,7 @@ Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário q
 * **Funcionalidade 12:** GET('/api/v1/unidades/{unit_id}/acervo')  
   Apresenta o acervo total de processos ativos na unidade judiciária.
 
-* **Funcionalidade 13:** GET('/api/v1/unidades/procedimentos_e_peticoes_em_tramitacao')  
-  Retorna dados agregados sobre petições e procedimentos em tramitação em todas as unidades.
 
-* **Funcionalidade 14:** GET('/api/v1/unidades/suspensos_arquivo_provisorio')  
-  Exibe o total de processos suspensos ou arquivados provisoriamente em todas as unidades.
-
-* **Funcionalidade 15:** GET('/api/v1/unidades/processos_conclusos_por_tipo')  
-  Informa o total de processos conclusos por tipo em todas as unidades judiciárias.
-
-* **Funcionalidade 16:** GET('/api/v1/unidades/controle_de_prisoes')  
-  Exibe o controle geral de prisões em todas as unidades do sistema.
-
-* **Funcionalidade 17:** GET('/api/v1/unidades/controle_de_diligencias_pje')  
-  Fornece o controle consolidado das diligências do PJe em todas as unidades.
-
-* **Funcionalidade 18:** GET('/api/v1/unidades/demonstrativo_de_distribuicoes')  
-  Retorna um demonstrativo geral de distribuições de processos em todas as unidades.
-
-* **Funcionalidade 19:** GET('/api/v1/unidades/processos_baixados')  
-  Lista o total de processos baixados por todas as unidades judiciárias.
-
-* **Funcionalidade 20:** GET('/api/v1/unidades/atos_judiciais_proferidos')  
-  Mostra a quantidade de atos judiciais proferidos por todas as unidades.
-
-* **Funcionalidade 21:** GET('/api/v1/unidades/acervo')  
-  Exibe o acervo total de processos ativos em todas as unidades.
 
 ### 2.2 Arquitetura do Código
 ```
@@ -183,7 +191,7 @@ Entrega com foco na integração entre backend e frontend:
 * Atualização nos schemas para refletir os novos dados;
 * Entrega dos endpoints 13, 14, 15, 16, 17, 18, 19, 20 e 21.
 
-#### Etapa 6: 27 de jul. de 2025
+#### Etapa 6: 03 de ago. de 2025
 Nesta etapa, o foco será consolidar e preparar a versão final da aplicação, com as seguintes ações:
 * Revisão completa do código, identificando e corrigindo possíveis falhas, inconsistências ou comportamentos indesejados;
 * Garantia de legibilidade, com comentários claros, organização dos blocos de código e nomenclaturas padronizadas, facilitando futuras manutenções;
