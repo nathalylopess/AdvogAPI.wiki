@@ -26,6 +26,7 @@ Este manual destina-se a Max Miller
 - [Requisitos funcionais (Casos de Uso)](#requisitos-funcionais-casos-de-uso)
   - [Autenticação](#autenticação)
   - [Unidades judiciárias](#unidades-judiciárias)
+  - [Unidade judiciária específica](#unidade-judiciária-específica)
 - [Requisitos não funcionais](#requisitos-não-funcionais)
   - [NF001 Portabilidade](#nf001-portabilidade)
   - [NF002 Compatibilidade de dados](#nf002-compatibilidade-de-dados)
