@@ -77,41 +77,51 @@ A arquitetura permitirá expansões futuras, como a inclusão de módulos de int
 
 ## Requisitos funcionais (Casos de Uso)
 
-### RF001 Solicitar Dados
+### Autenticação
 
-Permite que o usuário solicite dados das Unidades Judiciárias, com opções de filtro e formato de saída (.csv, .xlsx, etc).  
+#### RF001 Autenticar usuário 
+
+Rota que autentica usuário e retorna JWT, permitindo o usuário obter seu token de acesso (POST `/api/v1/auth/token`).
+ 
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF002 Escolher Filtros e Formato
+### RF002 Criar usuário
 
-(Incluso em “Solicitar Dados”) Permite que o usuário refine a solicitação de dados, selecionando filtros específicos e o formato do arquivo.  
+Cria novo usuário com senha criptografada (`POST /api/v1/auth/usuarios`).
+
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF003 Visualizar Dados
+### RF003 Consultar usuário logado
 
-Permite que o usuário visualize os dados solicitados, com destaque para a data da última consulta e o status de atualização.  
+Retorna o usuário autenticado.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+### Unidades judiciárias 
+
+### RF001 Consultar os dados de todas as unidades
+
+Retorna dados JSON de todas as unidades judiciárias coletadas pelo scraper.
+
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF004 Verificar Atualização e Última Consulta
+### RF002 Consultar os processos em tramitação de todas as unidades
 
-(Incluso em “Visualizar Dados”) Permite que o usuário veja se os dados estão atualizados e a data da última vez que foram consultados.  
+Retorna dados JSON dos processos em tramitação de todas as unidades.
+
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF005 Exportar Dados
+### RF003 Consultar procedimentos
 
-Permite que o usuário exporte os dados solicitados em arquivos (.csv, .xlsx, etc).  
+Retorna dados JSON dos procedimentos e petições sem tramitação de todas as unidades.
+
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
-
-### RF006 Usar IA para Análise
-
-Permite que o usuário utilize funcionalidades de IA para analisar ou gerar conteúdos a partir dos dados exportados.  
-**Ator:** Usuário  
-**Prioridade:** ☐ Essencial ☐ Importante ☑ Desejável
 
 ### RF007 Analisar Dados Recebidos
 
