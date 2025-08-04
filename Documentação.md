@@ -37,6 +37,18 @@ O projeto consiste em uma plataforma que permite aos usuários acessarem dados e
 Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário quando foi sua última consulta e se os dados estão atualizados ou em processo de atualização. O projeto também prevê a possibilidade de integrar inteligência artificial para apoiar o trabalho de advogados, com funcionalidades como análise de dados, interpretação de documentos digitais e geração automática de petições com base em comandos de texto. Outra funcionalidade planejada é a análise comparativa entre dados novos e dados anteriormente consultados.
 
 ### 2.1 Funcionalidades Principais
+#### Autenticação
+Estas rotas são responsáveis pelo controle de acesso ao sistema:
+
+* Funcionalidade A1: POST(/api/v1/auth/token)
+  Autentica um usuário com login e senha, retornando um token de acesso (JWT). Esse token deve ser incluído no cabeçalho das requisições às rotas protegidas (Authorization: Bearer <token>).
+
+* Funcionalidade A2: POST(/api/v1/auth/usuarios)
+  Registra um novo usuário no sistema com as credenciais fornecidas. Essa rota cria uma nova entrada no banco de dados com os dados do usuário e senha criptografada.
+
+* Funcionalidade A3: GET(/api/v1/auth/usuarios/atual)
+  Retorna os dados do usuário atualmente autenticado, com base no token de acesso fornecido. Ideal para exibir dados de perfil ou verificar se a autenticação está funcionando corretamente.
+
 #### Unidades
 Estas rotas retornam dados coletados de todas as unidades:
 
