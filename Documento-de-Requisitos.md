@@ -86,14 +86,14 @@ Rota que autentica usuário e retorna JWT, permitindo o usuário obter seu token
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF002 Criar usuário
+#### RF002 Criar usuário
 
 Cria novo usuário com senha criptografada (`POST /api/v1/auth/usuarios`).
 
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF003 Consultar usuário logado
+#### RF003 Consultar usuário logado
 
 Retorna o usuário autenticado.
 
@@ -102,50 +102,75 @@ Retorna o usuário autenticado.
 
 ### Unidades judiciárias 
 
-### RF001 Consultar os dados de todas as unidades
+#### RF001 Consultar os dados de todas as unidades
 
 Retorna dados JSON de todas as unidades judiciárias coletadas pelo scraper.
 
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF002 Consultar os processos em tramitação de todas as unidades
+#### RF002 Consultar os processos em tramitação de todas as unidades
 
 Retorna dados JSON dos processos em tramitação de todas as unidades.
 
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF003 Consultar procedimentos
+#### RF003 Consultar procedimentos
 
 Retorna dados JSON dos procedimentos e petições sem tramitação de todas as unidades.
 
 **Ator:** Usuário  
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF007 Analisar Dados Recebidos
+#### RF004 Consultar arquivos suspensos / arquivo provisório de todas as unidades
 
-(Extensão de “Usar IA para Análise”) A IA interpreta os dados solicitados para gerar *insights*.  
+Retorna dados JSON dos arquivos suspensos / arquivo provisório de todas as unidades.
+
 **Ator:** Usuário  
-**Prioridade:** ☐ Essencial ☐ Importante ☑ Desejável
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF008 Analisar Documentos Nativos Digitais
+#### RF005 Consultar processos conclusos por tipo
 
-(Extensão de “Usar IA para Análise”) Permite que a IA analise documentos em formatos digitais fornecidos pelo usuário.  
+Retorna dados JSON dos processos conclusos por tipo de todas as unidades.
+
 **Ator:** Usuário  
-**Prioridade:** ☐ Essencial ☐ Importante ☑ Desejável
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF009 Gerar Petições Judiciais via Prompt
+#### RF006 Consultar controle de prisões
 
-(Extensão de “Usar IA para Análise”) O usuário insere um prompt e a IA gera uma petição baseada nos dados.  
+Retorna dados JSON do controle de prisões de todas as unidades.
+ 
 **Ator:** Usuário  
-**Prioridade:** ☐ Essencial ☐ Importante ☑ Desejável
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
-### RF010 Comparar Dados Atuais com Anteriores
+#### RF007 Consultar controle de diligências
 
-(Extensão de “Usar IA para Análise”) A IA compara os dados atuais com registros anteriores para identificar variações ou tendências.  
+Retorna dados JSON do controle de diligência de todas as unidades.
+
 **Ator:** Usuário  
-**Prioridade:** ☐ Essencial ☐ Importante ☑ Desejável
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
+
+#### RF008 Consultar demonstrativo de distribuições
+
+Retorna dados JSON do demonstrativo de distribuições de todas as unidades.
+
+**Ator:** Usuário 
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
+
+#### RF009 Consultar processos baixados
+
+Retorna dados JSON dos processos baixados de todas as unidades.
+
+**Ator:** Usuário 
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
+
+#### RF010 Consultar atos judiciais
+
+Retorna dados JSON dos atos judiciais proferidos de todas as unidades.
+
+**Ator:** Usuário 
+**Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
 ---
 
