@@ -25,8 +25,7 @@ Este manual destina-se a Max Miller
 - [Definições de tecnologias e arquitetura](#definições-de-tecnologias-e-arquitetura)
 - [Requisitos funcionais (Casos de Uso)](#requisitos-funcionais-casos-de-uso)
   - [Autenticação](#autenticação)
-  - [Unidades](#unidades-judiciárias)
-
+  - [Unidades judiciárias](#unidades-judiciárias)
 - [Requisitos não funcionais](#requisitos-não-funcionais)
   - [NF001 Portabilidade](#nf001-portabilidade)
   - [NF002 Compatibilidade de dados](#nf002-compatibilidade-de-dados)
