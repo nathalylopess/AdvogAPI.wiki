@@ -7,6 +7,10 @@
 * Python
 * FastAPI
 * Uvicorn
+* SQLModel
+* Pydantic
+* Python-jose
+* Passlib[bcrypt]
 * Rich
 * Selenium
 * Google Chrome 137.0.7151.68 + [Chrome Driver](https://googlechromelabs.github.io/chrome-for-testing/#stable) 
