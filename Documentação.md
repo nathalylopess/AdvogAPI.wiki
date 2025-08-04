@@ -40,13 +40,13 @@ Além de facilitar o acesso aos dados, coletados por um scraper, o sistema futur
 #### Autenticação
 Estas rotas são responsáveis pelo controle de acesso ao sistema:
 
-* Funcionalidade A1: POST(/api/v1/auth/token)
+* **Funcionalidade A1:** POST(/api/v1/auth/token)  
   Autentica um usuário com login e senha, retornando um token de acesso (JWT). Esse token deve ser incluído no cabeçalho das requisições às rotas protegidas (Authorization: Bearer <token>).
 
-* Funcionalidade A2: POST(/api/v1/auth/usuarios)
+* **Funcionalidade A2:** POST(/api/v1/auth/usuarios) 
   Registra um novo usuário no sistema com as credenciais fornecidas. Essa rota cria uma nova entrada no banco de dados com os dados do usuário e senha criptografada.
 
-* Funcionalidade A3: GET(/api/v1/auth/usuarios/atual)
+* **Funcionalidade A3:** GET(/api/v1/auth/usuarios/atual)
   Retorna os dados do usuário atualmente autenticado, com base no token de acesso fornecido. Ideal para exibir dados de perfil ou verificar se a autenticação está funcionando corretamente.
 
 #### Unidades
