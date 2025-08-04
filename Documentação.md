@@ -16,6 +16,11 @@
 * Google Chrome 137.0.7151.68 + [Chrome Driver](https://googlechromelabs.github.io/chrome-for-testing/#stable) 
 * Docker
 
+### Extras
+
+* SonarQube
+* Qodana
+
 ### **Descrição** 
 
 **Implementação da camada de API REST da AdvogAPI**
