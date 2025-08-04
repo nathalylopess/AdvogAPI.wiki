@@ -18,7 +18,7 @@
 
 O projeto é estruturado modularmente, com separação clara entre camadas e responsabilidades. A camada de API, implementada no arquivo `endpoints.py` dentro do pacote `app.api`, utiliza o FastAPI para definir os endpoints REST, que expõem os dados coletados das unidades judiciárias do TJRN.
 
-Os endpoints acessam os dados por meio da injeção de dependência do serviço `DataService` (em `app.services.data_service`), que gerencia a extração, armazenamento e atualização dos dados coletados via web scraping com Selenium (implementado em `app.services.scraper`). A aplicação transforma os dados brutos obtidos em estruturas tipadas, conforme os schemas definidos em `app.models.schemas`, garantindo a validação e a documentação automática pelo FastAPI.
+Os endpoints acessam os dados por meio da injeção de dependência do serviço `DataService` (em `app.services.data_service`), que gerencia a extração, armazenamento e atualização dos dados coletados via web scraping com Selenium (implementado em `app.services.tjrn_scraper`). A aplicação transforma os dados brutos obtidos em estruturas tipadas, conforme os schemas definidos em `app.models.schemas`, garantindo a validação e a documentação automática pelo FastAPI.
 
 O sistema oferece funcionalidades para listar todas as unidades, consultar uma unidade específica e obter dados detalhados dos processos em tramitação, aplicando transformações que organizam as informações em formatos fáceis de consumir. Erros de processamento ou ausência de dados são tratados com exceções HTTP apropriadas, e o registro de logs é feito para facilitar a depuração.
 
@@ -32,9 +32,9 @@ O objetivo deste projeto é permitir que o usuário solicite dados gerais ou esp
 
 ### O que é o projeto?
 
-O projeto consiste em uma plataforma que permite aos usuários acessarem dados específicos das Unidades Judiciárias disponíveis no site [GPSJus - TJRN](https://gpsjus.tjrn.jus.br/1grau_gerencial_publico.php), de forma rápida, organizada e em diferentes formatos, como arquivos .csv. Por meio do sistema, é possível consultar informações detalhadas, como processos em tramitação há mais de 100 dias, controle de prisões e diligências (PJe), filtrando por grupo (como o COJUD) e por localidade (por exemplo, todas as unidades de Caicó).
+O projeto consiste em uma plataforma que permite aos usuários acessarem dados específicos das Unidades Judiciárias disponíveis no site [GPSJus - TJRN](https://gpsjus.tjrn.jus.br/1grau_gerencial_publico.php), de forma rápida, em formato JSON. Por meio do sistema, é possível consultar informações detalhadas, como processos em tramitação há mais de 100 dias, controle de prisões e diligências (PJe), filtrando por grupo (como o COJUD) e por unidade judiciária.
 
-Além de facilitar o acesso a dados atualizados, o sistema informa ao usuário quando foi sua última consulta e se os dados estão atualizados ou em processo de atualização. O projeto também prevê a possibilidade de integrar inteligência artificial para apoiar o trabalho de advogados, com funcionalidades como análise de dados, interpretação de documentos digitais e geração automática de petições com base em comandos de texto. Outra funcionalidade planejada é a análise comparativa entre dados novos e dados anteriormente consultados.
+Além de facilitar o acesso aos dados, coletados por um scraper, o sistema futuramente informará ao usuário quando foi sua última consulta e se os dados estão atualizados ou em processo de atualização. O projeto também prevê a possibilidade de integrar inteligência artificial para apoiar o trabalho de advogados, com funcionalidades como análise de dados, interpretação de documentos digitais e geração automática de petições com base em comandos de texto. Outra funcionalidade planejada é a análise comparativa entre dados novos e dados anteriormente consultados.
 
 ### 2.1 Funcionalidades Principais
 #### Autenticação
