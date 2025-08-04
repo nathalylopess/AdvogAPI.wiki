@@ -164,6 +164,78 @@ Retorna dados JSON dos atos judiciais proferidos de todas as unidades.
 **Ator:** Usuário 
 **Prioridade:** ☑ Essencial ☐ Importante ☐ Desejável
 
+### Unidade judiciária específica
+
+#### RF001 Consultar os dados de uma unidade
+
+Retorna dados JSON de uma unidade específica.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF002 Consultar os processos em tramitação de uma unidade
+
+Retorna dados JSON dos processos em tramitação de uma unidade específica.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF003 Consultar procedimentos de uma unidade
+
+Retorna dados JSON dos procedimentos e petições sem tramitação de uma unidade específica.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF004 Consultar arquivos suspensos / arquivo provisório de uma unidade
+
+Retorna dados JSON dos arquivos suspensos / arquivo provisório de uma unidade específica.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF005 Consultar processos conclusos por tipo de uma unidade
+
+Retorna dados JSON dos processos conclusos por tipo de uma unidade específica.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF006 Consultar controle de prisões de uma unidade
+
+Retorna dados JSON do controle de prisões de uma unidade específica.
+ 
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF007 Consultar controle de diligências de uma unidade
+
+Retorna dados JSON do controle de diligência de uma unidade específica.
+
+**Ator:** Usuário  
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF008 Consultar demonstrativo de distribuições de uma unidade
+
+Retorna dados JSON do demonstrativo de distribuições de uma unidade específica.
+
+**Ator:** Usuário 
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF009 Consultar processos baixados de uma unidade
+
+Retorna dados JSON dos processos baixados de uma unidade específica.
+
+**Ator:** Usuário 
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
+#### RF010 Consultar atos judiciais de uma unidade
+
+Retorna dados JSON dos atos judiciais proferidos de uma unidade específica.
+
+**Ator:** Usuário 
+**Prioridade:** ☐ Essencial ☑ Importante ☐ Desejável
+
 ---
 
 ## Requisitos não funcionais
