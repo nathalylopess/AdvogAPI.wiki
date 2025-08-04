@@ -24,7 +24,7 @@ Este manual destina-se a Max Miller
 - [Visão Geral deste Documento](#visão-geral-deste-documento)
 - [Definições de tecnologias e arquitetura](#definições-de-tecnologias-e-arquitetura)
 - [Requisitos funcionais (Casos de Uso)](#requisitos-funcionais-casos-de-uso)
-  - [RF001 Solicitar Dados](#rf001-solicitar-dados)
+  - [RF001 Autenticação](#autenticação)
   - [RF002 Escolher Filtros e Formato](#rf002-escolher-filtros-e-formato)
   - [RF003 Visualizar Dados](#rf003-visualizar-dados)
   - [RF004 Verificar Atualização e Última Consulta](#rf004-verificar-atualização-e-última-consulta)
